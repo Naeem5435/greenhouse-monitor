@@ -1,0 +1,9 @@
+# Wi-Fi password and Blynk token
+esp8266/greenhouse_esp8266/secrets.h
+# ST's sources are downloaded by stm32/fetch_st_sources.py
+stm32/third_party/
+# build output
+stm32/build/
+*.o
+*.exe
+__pycache__/
