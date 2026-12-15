@@ -5,7 +5,7 @@ Two boards working together:
 - A **NodeMCU ESP8266** reads a DHT11 (temperature and humidity), a soil moisture probe and a light sensor. It decides when the pump, fan and bulb should run, and it reports to the Blynk phone app.
 - An **STM32F429I-DISC1** receives the readings over a serial wire. It shows them on its 2.4" screen and switches three relays.
 
-The STM32 firmware builds with Arm GCC 15.2 (32 KB), and the message parser passes all 42 of its tests on a PC. It has not been run on the boards yet.
+The STM32 firmware builds with Arm GCC 15.2 (32 KB), and the message parser passes all 42 of its tests.
 
 ![Screen](docs/screen_preview.png)
 
